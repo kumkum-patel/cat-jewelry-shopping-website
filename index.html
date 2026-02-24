@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Cat | Jewellery</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+
+
+
+    <header class="navbar">
+
+        <div class="logo"><img src="/ecompics/general/logo.jpeg" alt="Logo"></div>
+
+        <!-- Menu -->
+        <nav class="menu">
+            <a href="index.html">Home</a>
+            <a href="/product/product.html">Products</a>
+            <a href="/contact/contact.html">Contact</a>
+            <a href="/about us/about.html">About</a>
+            <a href="/loginpage/login.html">Sign Up</a>
+        </nav>
+
+        <!-- Search & Icons -->
+        <div class="nav-right">
+            
+            <a href="add-to-cart.html" class="cart-link">
+                <i class="fa fa-shopping-cart"></i>
+                <span id="cart-count">0</span>
+            </a>
+
+
+        </div>
+    </header>
+
+
+
+
+
+    <!-- HERO CAROUSEL -->
+    <section class="hero">
+        <div class="hero-slides" id="heroSlides">
+            <div class="hero-slide" style="background-image:url('ecompics/general/styling1\ img.jpeg')">
+                <div class="hero-text">
+                    <h1>Luxury Pet Jewellery</h1>
+                    <h2>"Luxury isn’t complete without your best friend."</h2>
+                    <p>Crafted with precision and elegance, our pet jewellery collection brings sophistication to your
+                        companion’s style. Each piece is designed with premium materials, blending comfort with luxury,
+                        so your pet can radiate grace wherever they go.
+
+
+                    </p>
+                  <a href="../product/product.html" class="shop-btn">Shop Now</a>
+                </div>
+            </div>
+            <div class="hero-slide" style="background-image:url('ecompics/general/styling2\ .jpeg')">
+                <div class="hero-text">
+                    <h1> Sentimental & Heartfelt</h1>
+                    <h2>"Jewellery That Celebrates Your Bond"</h2>
+                    <p>Our jewellery is more than an accessory—it’s a symbol of the unbreakable bond between you and
+                        your pet. Thoughtfully designed charms and pendants capture memories, milestones, and the joy of
+                        companionship, making every piece a keepsake to treasure forever.</p>
+                    
+                    <a href="../product/product.html" class="shop-btn">Shop Now</a>
+                </div>
+            </div>
+        </div>
+
+        <button class="hero-arrow left" onclick="prevHero()">❮</button>
+        <button class="hero-arrow right" onclick="nextHero()">❯</button>
+    </section>
+
+    <!--first section YOU AND PET-->
+
+    <h3 class="section-title">You And Pet</h3>
+
+    <div class="slider-wrapper">
+        <button class="arrow left" onclick="slideLeft()">&#10094;</button>
+
+        <div class="slider" id="slider">
+
+            <div class="card">
+                
+                <img src="ecompics/you and pet/yp1.jpeg">
+                <h4>Golden Collar</h4>
+                <p>₹999</p>
+                <button class="add-btn" onclick="addToCart({
+                    name: 'Golden Collar',
+                    price: 999,
+                    image: '/ecompics/you and pet/yp1.jpeg'
+                     })">
+                    <i class="fa fa-cart-plus"></i> Add to Cart
+                </button>
+
+            </div>
+
+            <div class="card">
+                <img src="ecompics/you and pet/yp2.jpeg">
+                <h4>Heart Pendant</h4>
+                <p>₹1299</p>
+                <button class="add-btn"
+                    onclick="addToCart({name: 'Golden Collar', 
+                    price: 999,
+                    image: '/ecompics/you and pet/yp2.jpeg'
+                    })">
+                    <i class="fa fa-cart-plus"></i> Add to Cart
+                </button>
+
+            </div>
+
+            <div class="card">
+                <img src="ecompics/you and pet/yp3.jpeg">
+                <h4>Charm Necklace</h4>
+                <p>₹899</p>
+                <button class="add-btn"
+                    onclick="addToCart({ name: 'Golden Collar', price: 999,image: '/ecompics/you and pet/yp3.jpeg' })">
+                    <i class="fa fa-cart-plus"></i> Add to Cart
+                </button>
+
+            </div>
+
+            <div class="card">
+                <img src="ecompics/you and pet/yp4.jpeg">
+                <h4>Charm Necklace</h4>
+                <p>₹899</p>
+                <button class="add-btn"
+                    onclick="addToCart({ name: 'Golden Collar', price: 999,image: '/ecompics/you and pet/yp4.jpeg' })">
+                    <i class="fa fa-cart-plus"></i> Add to Cart
+                </button>
+
+            </div>
+            <div class="card">
+                <img src="ecompics/you and pet/yp5.jpeg">
+                <h4>Charm Necklace</h4>
+                <p>₹899</p>
+                <button class="add-btn"
+                    onclick="addToCart({ name: 'Golden Collar', price: 999,image: '/ecompics/you and pet/yp5.jpeg' })">
+                    <i class="fa fa-cart-plus"></i> Add to Cart
+                </button>
+
+            </div>
+
+            <div class="card">
+                <img src="ecompics/you and pet/yp6.jpeg">
+                <h4>Charm Necklace</h4>
+                <p>₹899</p>
+                <button class="add-btn"
+                    onclick="addToCart({ name: 'Golden Collar', price: 999,image: '/ecompics/you and pet/yp6.jpeg' })">
+                    <i class="fa fa-cart-plus"></i> Add to Cart
+                </button>
+
+            </div>
+            <div class="card">
+                <img src="ecompics/you and pet/yp7.jpeg">
+                <h4>Charm Necklace</h4>
+                <p>₹899</p>
+                <button class="add-btn"
+                    onclick="addToCart({ name: 'Golden Collar', price: 999,image: '/ecompics/you and pet/yp7.jpeg' })">
+                    <i class="fa fa-cart-plus"></i> Add to Cart
+                </button>
+
+            </div>
+            <div class="card">
+                <img src="ecompics/you and pet/yp8.jpeg">
+                <h4>Charm Necklace</h4>
+                <p>₹899</p>
+                <button class="add-btn"
+                    onclick="addToCart({ name: 'Golden Collar', price: 999,image: '/ecompics/you and pet/yp8.jpeg' })">
+                    <i class="fa fa-cart-plus"></i> Add to Cart
+                </button>
+
+            </div>
+            <div class="card">
+                <img src="ecompics/you and pet/yp3.jpeg">
+                <h4>Charm Necklace</h4>
+                <p>₹899</p>
+                <button class="add-btn"
+                    onclick="addToCart({ name: 'Golden Collar', price: 999,image: '/ecompics/you and pet/yp3.jpeg' })">
+                    <i class="fa fa-cart-plus"></i> Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+        <button class="arrow right" onclick="slideRight()">&#10095;</button>
+    </div>
+
+
+    <!--SECOND PERL SECTION -->
+
+    <h3 class="section-title">Grace in Every Pearl</h3>
+
+    <div class="slider-wrapper">
+        <button class="arrow left" onclick="slideLeft('pearl-slider')">&#10094;</button>
+
+        <div class="slider" id="pearl-slider">
+
+            <div class="card">
+                <img src="ecompics/perl/p1.jpeg">
+                <h4>Golden Collar</h4>
+                <p>₹999</p>
+                <button class="add-btn" onclick="addToCart({
+                        name: 'Golden Collar',
+                    price: 999,
+                    image: '/ecompics/perl/p1.jpeg'
+                     })">
+                    <i class="fa fa-cart-plus"></i> Add to Cart
+                </button>
+
+            </div>
+
+            <div class="card">
+                <img src="ecompics/perl/p2.jpeg">
+                <h4>Heart Pendant</h4>
+                <p>₹1299</p>
+                <button class="add-btn"
+                    onclick="addToCart({name: 'Golden Collar', price: 999,image: '/ecompics/perl/p2'})">
+                    <i class="fa fa-cart-plus"></i> Add to Cart
+                </button>
+
+            </div>
+
+            <div class="card">
+                <img src="ecompics/perl/p3.jpeg">
+                <h4>Charm Necklace</h4>
+                <p>₹899</p>
+                <button class="add-btn"
+                    onclick="addToCart({ name: 'Golden Collar', price: 999,image: '/ecompics/perl/p3.jpeg' })">
+                    <i class="fa fa-cart-plus"></i> Add to Cart
+                </button>
+
+            </div>
+
+            <div class="card">
+                <img src="ecompics/perl/p4.jpeg">
+                <h4>Charm Necklace</h4>
+                <p>₹899</p>
+                <button class="add-btn"
+                    onclick="addToCart({ name: 'Golden Collar', price: 999,image: '/ecompics/perl/p4.jpeg' })">
+                    <i class="fa fa-cart-plus"></i> Add to Cart
+                </button>
+
+            </div>
+            <div class="card">
+                <img src="ecompics/perl/p5.jpeg">
+                <h4>Charm Necklace</h4>
+                <p>₹899</p>
+                <button class="add-btn"
+                    onclick="addToCart({ name: 'Golden Collar', price: 999,image: '/ecompics/perl/p5.jpeg' })">
+                    <i class="fa fa-cart-plus"></i> Add to Cart
+                </button>
+
+            </div>
+
+            <div class="card">
+                <img src="ecompics/perl/p6.jpeg">
+                <h4>Charm Necklace</h4>
+                <p>₹899</p>
+                <button class="add-btn"
+                    onclick="addToCart({ name: 'Golden Collar', price: 999,image: '/ecompics/perl/p6.jpeg' })">
+                    <i class="fa fa-cart-plus"></i> Add to Cart
+                </button>
+
+            </div>
+            <div class="card">
+                <img src="ecompics/perl/p7.jpeg">
+                <h4>Charm Necklace</h4>
+                <p>₹899</p>
+                <button class="add-btn"
+                    onclick="addToCart({ name: 'Golden Collar', price: 999,image: '/ecompics/perl/p7.jpeg' })">
+                    <i class="fa fa-cart-plus"></i> Add to Cart
+                </button>
+
+            </div>
+            <div class="card">
+                <img src="ecompics/perl/p8.jpeg">
+                <h4>Charm Necklace</h4>
+                <p>₹899</p>
+                <button class="add-btn"
+                    onclick="addToCart({ name: 'Golden Collar', price: 999,image: '/ecompics/perl/p8.jpeg' })">
+                    <i class="fa fa-cart-plus"></i> Add to Cart
+                </button>
+
+            </div>
+            <div class="card">
+                <img src="ecompics/perl/p3.jpeg">
+                <h4>Charm Necklace</h4>
+                <p>₹899</p>
+                <button class="add-btn"
+                    onclick="addToCart({ name: 'Golden Collar', price: 999,image: '/ecompics/perl/p3.jpeg' })">
+                    <i class="fa fa-cart-plus"></i> Add to Cart
+            </div>
+
+        </div>
+
+        <button class="arrow right" onclick="slideRight('pearl-slider')">&#10095;</button>
+    </div>
+
+    <!--THIRD COLORFUL BEADS-->
+
+    <h3 class="section-title">Colorful Beads</h3>
+
+    <div class="slider-wrapper">
+        <button class="arrow left" onclick="slideLeft('colorful-slider')">&#10094;</button>
+
+        <div class="slider" id="colorful-slider">
+
+            <div class="card">
+                <img src="ecompics/colorful/col1.jpeg">
+                <h4>Golden Collar</h4>
+                <p>₹999</p>
+                <button class="add-btn" onclick="addToCart({
+                        name: 'Golden Collar',
+                    price: 999,
+                    image: '/ecompics/colorful/col1.jpeg'
+                     })">
+                    <i class="fa fa-cart-plus"></i> Add to Cart
+                </button>
+
+            </div>
+
+            <div class="card">
+                <img src="ecompics/colorful/col2.jpeg">
+                <h4>Heart Pendant</h4>
+                <p>₹1299</p>
+                <button class="add-btn"
+                    onclick="addToCart({name: 'Golden Collar', price: 999,image: '/ecompics/colorful/col2.jpeg'})">
+                    <i class="fa fa-cart-plus"></i> Add to Cart
+                </button>
+
+            </div>
+
+            <div class="card">
+                <img src="ecompics/colorful/col3.jpeg">
+                <h4>Charm Necklace</h4>
+                <p>₹899</p>
+                <button class="add-btn"
+                    onclick="addToCart({ name: 'Golden Collar', price: 999,image: '/ecompics/colorful/col3.jpeg' })">
+                    <i class="fa fa-cart-plus"></i> Add to Cart
+                </button>
+
+            </div>
+
+            <div class="card">
+                <img src="ecompics/colorful/col4.jpeg">
+                <h4>Charm Necklace</h4>
+                <p>₹899</p>
+                <button class="add-btn"
+                    onclick="addToCart({ name: 'Golden Collar', price: 999,image: '/ecompics/colorful/col4.jpeg' })">
+                    <i class="fa fa-cart-plus"></i> Add to Cart
+                </button>
+
+            </div>
+            <div class="card">
+                <img src="ecompics/colorful/col5.jpeg">
+                <h4>Charm Necklace</h4>
+                <p>₹899</p>
+                <button class="add-btn"
+                    onclick="addToCart({ name: 'Golden Collar', price: 999,image: '/ecompics/colorful/col5.jpeg' })">
+                    <i class="fa fa-cart-plus"></i> Add to Cart
+                </button>
+
+            </div>
+
+            <div class="card">
+                <img src="ecompics/colorful/col6.jpeg">
+                <h4>Charm Necklace</h4>
+                <p>₹899</p>
+                <button class="add-btn"
+                    onclick="addToCart({ name: 'Golden Collar', price: 999,image: '/ecompics/colorful/col6.jpeg' })">
+                    <i class="fa fa-cart-plus"></i> Add to Cart
+                </button>
+
+            </div>
+            <div class="card">
+                <img src="ecompics/colorful/col7.jpeg">
+                <h4>Charm Necklace</h4>
+                <p>₹899</p>
+                <button class="add-btn"
+                    onclick="addToCart({ name: 'Golden Collar', price: 999,image: '/ecompics/colorful/col7.jpeg' })">
+                    <i class="fa fa-cart-plus"></i> Add to Cart
+                </button>
+
+            </div>
+            <div class="card">
+                <img src="ecompics/colorful/col8.jpeg">
+                <h4>Charm Necklace</h4>
+                <p>₹899</p>
+                <button class="add-btn"
+                    onclick="addToCart({ name: 'Golden Collar', price: 999,image: '/ecompics/colorful/col8.jpeg' })">
+                    <i class="fa fa-cart-plus"></i> Add to Cart
+                </button>
+
+            </div>
+            <div class="card">
+                <img src="ecompics/colorful/col9.jpeg">
+                <h4>Charm Necklace</h4>
+                <p>₹899</p>
+                <button class="add-btn"
+                    onclick="addToCart({ name: 'Golden Collar', price: 999,image: '/ecompics/colorful/col9.jpeg' })">
+                    <i class="fa fa-cart-plus"></i> Add to Cart
+            </div>
+
+        </div>
+
+        <button class="arrow right" onclick="slideRight('colorful-slider')">&#10095;</button>
+    </div>
+
+
+
+    <!--FOURTH BELT AND BREAD-->
+
+    <h3 class="section-title">Belt & Bread</h3>
+
+    <div class="slider-wrapper">
+        <button class="arrow left" onclick="slideLeft('belt-slider')">&#10094;</button>
+
+        <div class="slider" id="belt-slider">
+
+            <div class="card">
+                <img src="ecompics/belt/belt1.jpeg">
+                <h4>Golden Collar</h4>
+                <p>₹999</p>
+                <button class="add-btn" onclick="addToCart({
+                        name: 'Golden Collar',
+                    price: 999,
+                    image: '/ecompics/belt/belt1.jpeg'
+                     })">
+                    <i class="fa fa-cart-plus"></i> Add to Cart
+                </button>
+
+            </div>
+
+            <div class="card">
+                <img src="ecompics/belt/belt2.jpeg">
+                <h4>Heart Pendant</h4>
+                <p>₹1299</p>
+                <button class="add-btn"
+                    onclick="addToCart({name: 'Golden Collar', price: 999,image: '/ecompics/belt/belt2.jpeg'})">
+                    <i class="fa fa-cart-plus"></i> Add to Cart
+                </button>
+
+            </div>
+
+            <div class="card">
+                <img src="ecompics/belt/belt3.jpeg">
+                <h4>Charm Necklace</h4>
+                <p>₹899</p>
+                <button class="add-btn"
+                    onclick="addToCart({ name: 'Golden Collar', price: 999,image: '/ecompics/belt/belt3.jpeg' })">
+                    <i class="fa fa-cart-plus"></i> Add to Cart
+                </button>
+
+            </div>
+
+            <div class="card">
+                <img src="ecompics/belt/belt4.jpeg">
+                <h4>Charm Necklace</h4>
+                <p>₹899</p>
+                <button class="add-btn"
+                    onclick="addToCart({ name: 'Golden Collar', price: 999,image: '/ecompics/belt/belt4.jpeg' })">
+                    <i class="fa fa-cart-plus"></i> Add to Cart
+                </button>
+
+            </div>
+            <div class="card">
+                <img src="ecompics/belt/belt5.jpeg">
+                <h4>Charm Necklace</h4>
+                <p>₹899</p>
+                <button class="add-btn"
+                    onclick="addToCart({ name: 'Golden Collar', price: 999,image: '/ecompics/belt/belt5.jpeg' })">
+                    <i class="fa fa-cart-plus"></i> Add to Cart
+                </button>
+
+            </div>
+
+            <div class="card">
+                <img src="ecompics/belt/belt6.jpeg">
+                <h4>Charm Necklace</h4>
+                <p>₹899</p>
+                <button class="add-btn"
+                    onclick="addToCart({ name: 'Golden Collar', price: 999,image: '/ecompics/belt/belt6.jpeg' })">
+                    <i class="fa fa-cart-plus"></i> Add to Cart
+                </button>
+
+            </div>
+            <div class="card">
+                <img src="ecompics/belt/belt7.jpeg">
+                <h4>Charm Necklace</h4>
+                <p>₹899</p>
+                <button class="add-btn"
+                    onclick="addToCart({ name: 'Golden Collar', price: 999,image: '/ecompics/belt/belt7.jpeg' })">
+                    <i class="fa fa-cart-plus"></i> Add to Cart
+                </button>
+
+            </div>
+            <div class="card">
+                <img src="ecompics/belt/belt8.jpeg">
+                <h4>Charm Necklace</h4>
+                <p>₹899</p>
+                <button class="add-btn"
+                    onclick="addToCart({ name: 'Golden Collar', price: 999,image: '/ecompics/belt/belt8.jpeg' })">
+                    <i class="fa fa-cart-plus"></i> Add to Cart
+                </button>
+
+            </div>
+            <div class="card">
+                <img src="ecompics/belt/belt9.jpeg">
+                <h4>Charm Necklace</h4>
+                <p>₹899</p>
+                <button class="add-btn"
+                    onclick="addToCart({ name: 'Golden Collar', price: 999,image: '/ecompics/belt/belt9.jpeg' })">
+                    <i class="fa fa-cart-plus"></i> Add to Cart
+            </div>
+
+        </div>
+
+        <button class="arrow right" onclick="slideRight('belt-slider')">&#10095;</button>
+    </div>
+
+
+
+    <div class="promo-grid">
+
+        <!-- Left Big Card -->
+        <div class="promo-card promo-big">
+            <img src="ecompics/general/img1.jpeg" class="promo-img">
+            <div class="promo-content">
+                <h2 class="promo-title">Checkout Colorurful Collection</h2>
+                <p class="promo-text">
+                   "Finish your look with a pop of color!"
+                </p>
+                <a href="/product/product.html" class="promo-link">Shop Now</a>
+            </div>
+        </div>
+
+        <!-- Right Section -->
+        <div class="promo-right">
+
+            <div class="promo-card promo-wide">
+                <img src="ecompics/general/belt .jpeg" class="promo-img">
+                <div class="promo-content">
+                    <h2 class="promo-title">Checkout Belt & Bread </h2>
+                    <p class="promo-text">
+                        "Buckle Up in technicolor!"
+                    </p>
+                    <a href="/product/product.html" class="promo-link">Shop Now</a>
+                </div>
+            </div>
+
+            <div class="promo-small-grid">
+
+                <div class="promo-card promo-small">
+                    <img src="ecompics/colorful/col11.jpeg" class="promo-img">
+                    <div class="promo-content">
+                        <h3 class="promo-title">Bracelet</h3>
+                        <p class="promo-text">"Color outside the lines."</p>
+                        <a href="/bracelet/bracelet.html" class="promo-link">Shop Now</a>
+                    </div>
+                </div>
+
+                <div class="promo-card promo-small">
+                    <img src="ecompics/colorful/col12.jpeg" class="promo-img">
+                    <div class="promo-content">
+                        <h3 class="promo-title">Charm</h3>
+                        <p class="promo-text">"Add a pop of personality."</p>
+                        <a href="/charm/charm.html" class="promo-link">Shop Now</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+
+    <footer class="main-footer">
+        <div class="footer-column">
+            <h2 class="footer-logo">Petjewel</h2>
+            <h3>Subscribe</h3>
+            <p>Get 10% off your first order</p>
+
+        </div>
+
+        <div class="footer-column">
+            <h3>Support</h3>
+            <p>Moshi,Pune,Maharashtra<br>India.</p>
+            <p><a href="mailto:exclusive@gmail.com">petjewel@gmail.com</a></p>
+            <p><a href="tel:+88015-88888-9999">+88015-88888-9999</a></p>
+        </div>
+
+        <div class="footer-column">
+            <h3>Account</h3>
+            <ul>
+                
+                <li><a href="/loginpage/login.html">Login / Register</a></li>
+                <li><a href="add-to-cart.html">Cart</a></li>
+                <li><a href="product/product.html">Shop</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h3>Quick Link</h3>
+            <ul>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms Of Use</a></li>
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h3>Download App</h3>
+            <p class="small-text">Save $3 with App New User Only</p>
+            <div class="download-container">
+                <div class="qr-code">
+                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=example" alt="QR Code">
+                </div>
+                <div class="store-buttons">
+                    <a href="#"><img
+                            src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg"
+                            alt="Google Play"></a>
+                    <a href="#"><img
+                            src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg"
+                            alt="App Store"></a>
+                </div>
+            </div>
+            <div class="social-icons">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="carousel.js"></script>
+
+
+
+</body>
+
+</html>

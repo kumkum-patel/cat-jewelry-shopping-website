@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Cart</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo"><img src="ecompics/general/logo.jpeg" alt="Logo"></div>
+    <nav class="menu">
+      <a href="index.html">Home</a>
+      <a href="product/product.html">Products</a>
+      <a href="contact/contact.html">Contact</a>
+      <a href="about us/about.html">About</a>
+      <a href="loginpage/login.html">Sign Up</a>
+    </nav>
+    <div class="nav-right">
+      <a href="add-to-cart.html" class="cart-link">
+        <i class="fa fa-shopping-cart"></i>
+        <span id="cart-count">0</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Cart Container -->
+  <div class="cart-container">
+    <div class="cart-main">
+      <div class="cart-header">
+        <h1>Shopping Cart</h1>
+        <p id="item-count">0 items</p>
+      </div>
+
+      <div id="cart-items" class="cart-items-list"></div>
+
+      <!-- Empty Cart Message -->
+      <div id="empty-cart" class="empty-cart">
+        <i class="fas fa-shopping-bag"></i>
+        <h2>Your cart is empty</h2>
+        <p>Start adding some items to your cart!</p>
+        <a href="product/product.html" class="btn-primary">Continue Shopping</a>
+      </div>
+    </div>
+
+    <!-- Cart Summary -->
+    <div class="cart-summary">
+      <div class="summary-box">
+        <h2>Order Summary</h2>
+        
+        <div class="summary-row">
+          <span>Subtotal:</span>
+          <span>₹<span id="subtotal">0</span></span>
+        </div>
+
+        <div class="summary-row">
+          <span>Discount:</span>
+          <span class="discount-label">₹<span id="discount">0</span></span>
+        </div>
+
+        <div class="summary-row">
+          <span>Shipping:</span>
+          <span id="shipping">Free</span>
+        </div>
+
+        <div class="summary-divider"></div>
+
+        <div class="summary-row total">
+          <span>Total:</span>
+          <span>₹<span id="total">0</span></span>
+        </div>
+
+        <button class="btn-checkout" onclick="proceedToCheckout()">Proceed to Checkout</button>
+        <a href="product/product.html" class="btn-continue">Continue Shopping</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Update cart count badge based on actual cartItems array
+    function updateCartCount() {
+      let cartItems = JSON.parse(localStorage.getItem("cartItems")) || [];
+      let cartCountEl = document.getElementById("cart-count");
+      if (cartCountEl) {
+        cartCountEl.innerText = cartItems.length;
+      }
+    }
+
+    function initializeCart() {
+      let cartItems = JSON.parse(localStorage.getItem("cartItems")) || [];
+      let container = document.getElementById("cart-items");
+      let emptyMessage = document.getElementById("empty-cart");
+      let itemCount = document.getElementById("item-count");
+
+      if (cartItems.length === 0) {
+        container.style.display = "none";
+        emptyMessage.style.display = "flex";
+        itemCount.textContent = "0 items";
+      } else {
+        emptyMessage.style.display = "none";
+        container.style.display = "grid";
+        itemCount.textContent = cartItems.length + " " + (cartItems.length === 1 ? "item" : "items");
+
+        container.innerHTML = "";
+        cartItems.forEach((item, index) => {
+          container.innerHTML += `
+            <div class="cart-item">
+              <img src="${item.image}" alt="${item.name}">
+              <div class="item-details">
+                <h4>${item.name}</h4>
+                <p class="item-price">₹${item.price}</p>
+              </div>
+              <div class="item-quantity">
+                <button onclick="updateQuantity(${index}, -1)">-</button>
+                <input type="number" value="${item.quantity || 1}" readonly>
+                <button onclick="updateQuantity(${index}, 1)">+</button>
+              </div>
+              <div class="item-total">
+                ₹${(item.price * (item.quantity || 1))}
+              </div>
+              <button class="btn-remove" onclick="removeFromCart(${index})">
+                <i class="fas fa-trash"></i>
+              </button>
+            </div>
+          `;
+        });
+      }
+      updateCartTotals();
+      updateCartCount();
+    }
+
+    function updateQuantity(index, change) {
+      let cartItems = JSON.parse(localStorage.getItem("cartItems")) || [];
+      cartItems[index].quantity = (cartItems[index].quantity || 1) + change;
+      
+      if (cartItems[index].quantity < 1) {
+        cartItems[index].quantity = 1;
+      }
+      
+      localStorage.setItem("cartItems", JSON.stringify(cartItems));
+      initializeCart();
+    }
+
+    function removeFromCart(index) {
+      let cartItems = JSON.parse(localStorage.getItem("cartItems")) || [];
+      cartItems.splice(index, 1);
+      localStorage.setItem("cartItems", JSON.stringify(cartItems));
+      initializeCart();
+    }
+
+    function updateCartTotals() {
+      let cartItems = JSON.parse(localStorage.getItem("cartItems")) || [];
+      let subtotal = 0;
+
+      cartItems.forEach(item => {
+        subtotal += item.price * (item.quantity || 1);
+      });
+
+      let discount = Math.floor(subtotal * 0.1); // 10% discount
+      let total = subtotal - discount;
+
+      document.getElementById("subtotal").textContent = subtotal;
+      document.getElementById("discount").textContent = discount;
+      document.getElementById("total").textContent = total;
+    }
+
+    function proceedToCheckout() {
+      let cartItems = JSON.parse(localStorage.getItem("cartItems")) || [];
+      if (cartItems.length === 0) {
+        alert("Your cart is empty!");
+        return;
+      }
+      alert("Proceeding to checkout with " + cartItems.length + " item(s). Total: ₹" + document.getElementById("total").textContent);
+      // You can redirect to checkout page here
+    }
+
+    // Initialize cart on page load
+    window.addEventListener("DOMContentLoaded", initializeCart);
+  </script>
+
+</body>
+
+</html>

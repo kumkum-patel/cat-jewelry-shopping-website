@@ -1,0 +1,216 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* Navbar */
+.navbar {
+  
+  background-image: url("/ecompics/general/back1.jpeg" );
+    background-position: center;
+    background-size: cover;
+    
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 70px;
+  border-bottom: 1px solid #96a3ba;
+}
+
+/* Logo */
+.logo {
+  font-size: 24px;
+  font-weight: 600;
+
+}
+
+.logo img {
+  width: 60px;
+  height: 60px;
+  margin-left: 8px;
+  border-radius: 50%;
+}
+
+/* Menu */
+.menu a {
+  margin: 0 18px;
+  text-decoration: none;
+  color: black;
+  position: relative;
+  padding-bottom: 4px;
+}
+
+/* Underline effect */
+.menu a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 2px;
+  background: black;
+  transition: 0.3s;
+}
+
+.menu a:hover::after,
+.menu a.active::after {
+  width: 100%;
+}
+
+/* Right side */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+/* Icons */
+.nav-right i {
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* MAIN SECTION */
+.contact-section {
+  display: flex;
+  justify-content: space-between;
+  padding: 60px;
+  background-image: url("/ecompics/general/back\ .jpeg");
+}
+
+.contact-info h1 {
+  font-size: 90px;
+  font-weight: bold;
+  margin-bottom: 40px;
+}
+
+.location,
+.hours {
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+/* FORM */
+.contact-form {
+  width: 40%;
+}
+
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form label {
+  font-size: 13px;
+  margin-top: 20px;
+}
+
+.name-fields {
+  display: flex;
+  gap: 20px;
+}
+
+input,
+select,
+textarea {
+  border: none;
+  border-bottom: 1px solid #000;
+  padding: 8px 0;
+  outline: none;
+  width: 100%;
+}
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 15px;
+  font-size: 13px;
+}
+
+.submit-btn {
+  margin-top: 30px;
+  width: 120px;
+  padding: 10px;
+  border-radius: 20px;
+  border: none;
+  background: black;
+  color: white;
+  cursor: pointer;
+}
+
+/* FOOTER */
+.footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 60px;
+  font-size: 14px;
+}
+
+.footer h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.socials span {
+  margin-right: 10px;
+  font-weight: bold;
+}
+
+.privacy {
+  margin-top: 10px;
+  font-size: 12px;
+}
+.main-footer {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 80px 5%;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    font-family: 'Inter', sans-serif;
+    gap: 30px;
+}
+
+.footer-column {
+    flex: 1;
+    min-width: 200px;
+}
+
+/* Typography */
+.footer-logo {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.footer-column h3 {
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 25px;
+}
+
+.footer-column p, 
+.footer-column ul li {
+    font-size: 16px;
+    margin-bottom: 16px;
+    color: #f5f5f5;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-column a {
+    color: inherit;
+    text-decoration: none;
+    transition: opacity 0.3s;
+}
+
+.footer-column a:hover {
+    opacity: 0.7;
+}
